@@ -8,4 +8,4 @@ Lately that means getting those landscapes ready for AI agents, which consume AP
 
 - 💼 [LinkedIn](https://linkedin.com/in/erikwilde) — where I'm most active
 - 📺 [Getting APIs to Work](https://youtube.com/@ErikWilde) — my YouTube channel on APIs, standards and the API community
-- 📄 [IETF Datatracker](https://datatracker.ietf.org/person/Erik%20Wilde) — 15 RFCs, including Problem Details for HTTP APIs, the YAML media type, and the Sunset and Deprecation HTTP header fields
+- 📄 [IETF Datatracker](https://datatracker.ietf.org/person/Erik%20Wilde) — 15 RFCs, including Problem Details for HTTP APIs (RFC 9457), the YAML media type (RFC 9512), and the Sunset (RFC 8594) and Deprecation (RFC 9745) HTTP header fields
